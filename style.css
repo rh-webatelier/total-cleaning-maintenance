@@ -237,3 +237,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 .brand__logo { width: 40px; height: 40px; border-radius: 9px; background: linear-gradient(150deg, var(--leaf), var(--leaf-600)); display:grid; place-items:center; color:#fff; font-family:var(--font-head); font-weight:700; font-size:.95rem; flex-shrink:0; }
 .reviews--single { max-width: 640px; margin-inline: auto; }
 .reviews--single .review { text-align:center; border-left:none; border-top:4px solid var(--leaf); }
+
+/* faq__intro sticky disabled on mobile — avoids overlap on phones */
+@media (max-width:899px){ .faq__intro{ position: static; top: auto; } }
