@@ -294,3 +294,27 @@ html.js img[loading="lazy"].is-loaded{ opacity:1; }
   .lightbox, .lightbox img, html.js img[loading="lazy"]{ transition:none; }
   .form-success__check{ animation:none; }
 }
+
+/* ===== before/after comparison slider ===== */
+.ba{ position:relative; margin:0 0 30px; border-radius:var(--radius-sm,8px); overflow:hidden;
+  box-shadow:var(--shadow,0 12px 30px rgba(0,0,0,.15)); aspect-ratio:16/10; background:#0d1b2a; --pos:50%; user-select:none; }
+.ba__img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.ba__img--before{ clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.ba__label{ position:absolute; bottom:16px; z-index:3; font-family:var(--font-body,sans-serif); font-size:.72rem;
+  font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:#fff; padding:6px 12px; border-radius:30px;
+  background:rgba(13,27,42,.72); backdrop-filter:blur(3px); }
+.ba__label--before{ left:16px; }
+.ba__label--after{ right:16px; background:var(--accent,#2f80c4); }
+.ba__divider{ position:absolute; top:0; bottom:0; left:var(--pos); width:3px; background:#fff; z-index:4;
+  transform:translateX(-1.5px); box-shadow:0 0 0 1px rgba(0,0,0,.15); }
+.ba__handle{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:46px; height:46px;
+  border-radius:50%; background:#fff; color:var(--accent,#2f80c4); display:flex; align-items:center; justify-content:center;
+  font-size:.9rem; font-weight:700; letter-spacing:-1px; box-shadow:0 4px 14px rgba(0,0,0,.3); }
+.ba__range{ position:absolute; inset:0; z-index:5; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize;
+  -webkit-appearance:none; appearance:none; background:transparent; }
+.ba__range::-webkit-slider-thumb{ -webkit-appearance:none; width:46px; height:100%; cursor:ew-resize; }
+.ba__range::-moz-range-thumb{ width:46px; height:100%; border:none; background:transparent; cursor:ew-resize; }
+.ba__range:focus-visible{ outline:2px solid var(--accent,#2f80c4); outline-offset:3px; }
+.ba__cap{ position:absolute; top:16px; left:50%; transform:translateX(-50%); z-index:3; font-size:.78rem;
+  color:#fff; background:rgba(13,27,42,.6); padding:5px 14px; border-radius:30px; backdrop-filter:blur(3px); }
+@media (max-width:560px){ .ba{ aspect-ratio:4/3; } .ba__handle{ width:40px; height:40px; } }
