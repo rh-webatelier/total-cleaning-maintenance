@@ -101,49 +101,42 @@
       </div>
     </div>
 
-    <section id="services" class="section">
+    <section id="services" class="section section--tight" data-seam style="--seam-to: var(--forest)">
       <div class="container">
-        <div class="section__head reveal">
+        <div class="section__head section__head--tight reveal">
           <p class="section__eyebrow">What We Do</p>
           <h2>Cleaner Spaces = Better Places</h2>
-          <p class="section__sub">Exterior cleaning that makes a home look after itself again — done properly, no corners cut.</p>
         </div>
-        <div class="cards">
-          <article class="scard reveal">
+        <div class="cards cards--compact">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M14 4l-2 5M10 9l8 3-9 9-4-4z"/></svg></div>
             <h3>Pressure Washing</h3>
-            <p>Driveways, patios, paths and yards brought back to life — years of dirt, moss and algae blasted away.</p>
           </article>
-          <article class="scard reveal">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 10h18M9 5v14M15 5v14"/></svg></div>
-            <h3>Driveway &amp; Patio Cleaning</h3>
-            <p>Block paving, flags and stone deep-cleaned — and re-sanded where needed to finish it off.</p>
+            <h3>Driveways &amp; Patios</h3>
           </article>
-          <article class="scard reveal">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg></div>
             <h3>Window Cleaning</h3>
-            <p>Streak-free windows, frames and sills — regular rounds or one-off cleans, whatever suits.</p>
           </article>
-          <article class="scard reveal">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg></div>
             <h3>Render Cleaning</h3>
-            <p>Softwashing for rendered and painted walls — clears green algae without damaging the finish.</p>
           </article>
-          <article class="scard reveal">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 8l2 10h14l2-10M7 12h10"/></svg></div>
-            <h3>Gutters, Fascias &amp; Soffits</h3>
-            <p>Gutters cleared and the whole fascia line washed down — the bits that make a house look tired.</p>
+            <h3>Gutters &amp; Fascias</h3>
           </article>
-          <article class="scard reveal">
+          <article class="scard scard--compact reveal">
             <div class="scard__icon"><svg viewBox="0 0 24 24"><path d="M5 8v11M12 8v11M19 8v11M3 12h18M3 16h18"/></svg></div>
             <h3>Fences &amp; Decking</h3>
-            <p>Fencing, decking and walls cleaned up and ready for a fresh coat, or just looking good as new.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section section--dark">
+    <section id="about" class="section section--dark" data-seam style="--seam-to: var(--tint)">
       <div class="container about__grid">
         <div class="about__media reveal">
           <img src="images/clean-driveway.jpg" alt="A driveway cleaned by Total Cleaning and Maintenance" loading="lazy" />
@@ -171,31 +164,35 @@
       </div>
     </section>
 
-    <section id="work" class="section section--tint">
+    <section id="work" class="section section--tint" data-seam style="--seam-to: var(--cream)">
       <div class="container">
         <div class="section__head reveal">
           <p class="section__eyebrow">Our Work</p>
           <h2>Before &amp; After</h2>
-          <p class="section__sub">A few recent cleans, straight from the Total Cleaning &amp; Maintenance Facebook page.</p>
+          <p class="section__sub">Drag the sliders — real cleans, straight from the Total CM Facebook page.</p>
         </div>
-        <figure class="ba reveal" data-ba>
-          <img class="ba__img ba__img--after" src="images/window-after.jpg" alt="Window after cleaning" loading="lazy" />
-          <img class="ba__img ba__img--before" src="images/window-before.jpg" alt="Window before cleaning" loading="lazy" />
-          <span class="ba__cap">Windows — drag to compare</span>
-          <span class="ba__label ba__label--before">Before</span>
-          <span class="ba__label ba__label--after">After</span>
-          <div class="ba__divider" aria-hidden="true"><span class="ba__handle">‹&nbsp;›</span></div>
-          <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare windows before and after cleaning" />
-        </figure>
-        <div class="gallery reveal">
-          <figure class="gallery__item gallery__item--wide"><img src="images/fascia-1.jpg" alt="Fascias, soffits &amp; guttering" loading="lazy" /><figcaption>Fascias, soffits &amp; guttering</figcaption></figure>
-          <figure class="gallery__item"><img src="images/fascia-2.jpg" alt="Soffit &amp; fascia wash" loading="lazy" /><figcaption>Soffit &amp; fascia wash</figcaption></figure>
-          <figure class="gallery__item"><img src="images/clean-driveway.jpg" alt="Pressure-washed driveway" loading="lazy" /><figcaption>Pressure-washed driveway</figcaption></figure>
+        <div class="ba-grid">
+          <figure class="ba reveal" data-ba>
+            <img class="ba__img ba__img--after" src="images/window-after.jpg" alt="Window after cleaning" loading="lazy" />
+            <img class="ba__img ba__img--before" src="images/window-before.jpg" alt="Window before cleaning" loading="lazy" />
+            <span class="ba__label ba__label--before">Before</span>
+            <span class="ba__label ba__label--after">After</span>
+            <div class="ba__divider" aria-hidden="true"><span class="ba__handle">‹&nbsp;›</span></div>
+            <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare windows before and after cleaning" />
+          </figure>
+          <figure class="ba reveal" data-ba>
+            <img class="ba__img ba__img--after" src="images/fascia-1.jpg" alt="Fascia and soffit after cleaning" loading="lazy" />
+            <img class="ba__img ba__img--before" src="images/fascia-2.jpg" alt="Fascia and soffit before cleaning, covered in moss and grime" loading="lazy" />
+            <span class="ba__label ba__label--before">Before</span>
+            <span class="ba__label ba__label--after">After</span>
+            <div class="ba__divider" aria-hidden="true"><span class="ba__handle">‹&nbsp;›</span></div>
+            <input class="ba__range" type="range" min="0" max="100" value="50" aria-label="Drag to compare fascias before and after cleaning" />
+          </figure>
         </div>
       </div>
     </section>
 
-    <section id="faq" class="section section--tint">
+    <section id="faq" class="section section--cream" data-seam style="--seam-to: var(--forest)">
       <div class="container faq__grid">
         <div class="faq__intro">
           <p class="section__eyebrow">Good to Know</p>
@@ -224,8 +221,18 @@
           </ul>
           <a href="#contact" class="btn btn--primary">Check Your Area</a>
         </div>
-        <div class="areas__map">
-          <iframe title="Total Cleaning &amp; Maintenance service area around Bingley, West Yorkshire" src="https://www.openstreetmap.org/export/embed.html?bbox=-2.15%2C53.79%2C-1.55%2C53.99&amp;layer=mapnik&amp;marker=53.8470%2C-1.8380" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="areas__map" role="img" aria-label="Service area radiating out from Bingley across Otley, Guiseley, Menston, Ilkley, Baildon, Skipton and Silsden">
+          <div class="map-radial">
+            <span class="map-ring r1"></span><span class="map-ring r2"></span>
+            <span class="pin" style="--x:30%;--y:16%">Skipton<i></i></span>
+            <span class="pin" style="--x:58%;--y:10%">Ilkley<i></i></span>
+            <span class="pin" style="--x:84%;--y:32%">Otley<i></i></span>
+            <span class="pin" style="--x:86%;--y:60%">Menston<i></i></span>
+            <span class="pin" style="--x:66%;--y:83%">Guiseley<i></i></span>
+            <span class="pin" style="--x:38%;--y:88%">Baildon<i></i></span>
+            <span class="pin" style="--x:11%;--y:55%">Silsden<i></i></span>
+            <span class="pin pin--home" style="--x:50%;--y:50%">Bingley<i></i></span>
+          </div>
         </div>
       </div>
     </section>

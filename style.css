@@ -325,6 +325,38 @@ html.js img[loading="lazy"].is-loaded{ opacity:1; }
 .areas__towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:22px 0 28px}
 .areas__towns li{font-size:.9rem;padding:8px 15px;border-radius:40px;background:rgba(255,255,255,.08);
   border:1px solid rgba(255,255,255,.18);color:#fff}
-.areas__map{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/11;background:#0f2236;
-  box-shadow:0 24px 55px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14)}
-.areas__map iframe{width:100%;height:100%;border:0;display:block}
+.areas__map{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/11;background:radial-gradient(circle at 50% 50%, #17324d, #0f2236 72%);
+  box-shadow:0 24px 55px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);padding:22px}
+.map-radial{position:relative;width:100%;height:100%}
+.map-ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px dashed rgba(255,255,255,.18);border-radius:50%}
+.map-ring.r1{width:44%;height:44%}
+.map-ring.r2{width:80%;height:80%}
+.pin{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);display:flex;flex-direction:column-reverse;
+  align-items:center;gap:6px;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.82);white-space:nowrap}
+.pin i{width:9px;height:9px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 5px rgba(47,128,196,.22)}
+.pin--home{font-size:.86rem;color:#fff;z-index:2}
+.pin--home i{width:15px;height:15px;background:#fff;box-shadow:0 0 0 7px rgba(255,255,255,.22)}
+@media(max-width:480px){.pin{font-size:.64rem}.pin--home{font-size:.78rem}}
+
+/* ===== section seams: subtle gradient fade into next section's colour ===== */
+[data-seam]{position:relative}
+[data-seam]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:64px;
+  background:linear-gradient(to bottom, transparent, var(--seam-to));pointer-events:none}
+.section--cream{background:var(--cream)}
+.section--tight{padding:64px 0}
+.section__head--tight{margin-bottom:34px}
+
+/* ===== compact services grid ===== */
+.cards--compact{gap:14px}
+@media(min-width:620px){.cards--compact{grid-template-columns:repeat(3,1fr)}}
+.scard--compact{display:flex;flex-direction:row;align-items:center;gap:14px;padding:18px 20px}
+.scard--compact .scard__icon{width:40px;height:40px;border-radius:11px;margin-bottom:0;flex:none}
+.scard--compact .scard__icon svg{width:19px;height:19px}
+.scard--compact h3{font-size:1.02rem;font-weight:600}
+
+/* ===== two before/after sliders side by side ===== */
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.ba-grid{grid-template-columns:1fr;gap:20px}}
+
+/* mobile drag fix: without this, touch-drag on the range gets hijacked by page scroll */
+.ba__range{touch-action:none}
