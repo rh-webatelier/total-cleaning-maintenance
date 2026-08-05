@@ -357,6 +357,7 @@ html.js img[loading="lazy"].is-loaded{ opacity:1; }
 /* ===== two before/after sliders side by side ===== */
 .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 @media(max-width:760px){.ba-grid{grid-template-columns:1fr;gap:20px}}
+.ba-grid--single{grid-template-columns:1fr;max-width:640px;margin-inline:auto}
 
 /* mobile drag fix: without this, touch-drag on the range gets hijacked by page scroll */
 .ba__range{touch-action:none}
